@@ -1041,7 +1041,7 @@ const ModernAutoCompleteDropdown: React.FC<AutoSuggestionInputProps> = ({
               ref={adorementRef}
               className={`${generateClassName(
                 'adorement',
-              )} qbs-autocomplete-adorement auto-dorpdown-adorement mr-[1px] ${
+              )} qbs-autocomplete-adorement auto-dorpdown-adorement mr-[3px] ${
                 isLoading ? 'bg-white' : ''
               }`}
             >

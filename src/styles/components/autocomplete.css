@@ -175,7 +175,7 @@ body * {
 .qbs-autocomplete-close-icon {
   position: absolute;
   top: calc(50% - 8px);
-  right: 2px; /* right-1 */
+  right: 4px; /* right-1 * 2 change to 4/ 
   padding-left: 0.25rem; /* px-1 */
   padding-right: 0.25rem; /* px-1 */
   display: flex;
